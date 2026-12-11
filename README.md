@@ -27,8 +27,6 @@
 <tr><td>🛒 <a href="https://github.com/Azizbeccoder/burak-app">Burak App</a></td><td>Full-stack MERN application</td></tr>
 <tr><td>🧠 <a href="https://github.com/Azizbeccoder/intro-to-DEEP-LEARNING">Intro to Deep Learning</a></td><td>Weekly DL tasks: MNIST, FashionMNIST, transforms, DataLoader</td></tr>
 </table>
-<h2>📊 GitHub Stats</h2>
-<p align="center"><img src="https://streak-stats.demolab.com?user=Azizbeccoder&theme=tokyonight" /></p>
 <h2>🤝 Let's Connect</h2>
 <p>
 <a href="mailto:abdulazizabduraxmonov.2903@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
